@@ -4,301 +4,441 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apartamento junto al Parque Cisneros</title>
-<meta name="description" content="Apartamento de 121 m² con 3 alcobas, estudio y parqueadero cubierto, junto al Parque Cisneros, en Santa Ana, Barranquilla. Fotos, ficha, mapa y visitas con cita.">
+<meta name="description" content="Apartamento de 121 m² con 3 alcobas, estudio y parqueadero cubierto, junto al Parque Cisneros, en Santa Ana, Barranquilla. Recorrido en fotos, ficha, mapa y visitas con cita.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="121 m² con estudio, junto al Parque Cisneros">
-<meta property="og:description" content="3 alcobas, estudio, 2 baños y parqueadero cubierto en Santa Ana, Barranquilla. Fotos, ficha, mapa y visitas con cita.">
+<meta property="og:description" content="3 alcobas, estudio, 2 baños y parqueadero cubierto en Santa Ana, Barranquilla. Recórrelo en fotos y pide tu visita.">
 <meta property="og:image" content="https://aptodirecto.com/cisneros/fotos/04.jpg">
 <meta property="og:url" content="https://aptodirecto.com/cisneros/">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#f2b632">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Diseño: ficha de producto. Foto grande y tarjeta de precio juntas arriba (figura y fondo);
-   fotos agrupadas por zona (proximidad); un solo color para todo lo que se puede tocar (semejanza);
-   la franja ocre del piso de granito corre como línea guía entre secciones (continuidad). */
+/* Mismo lenguaje del cartel: amarillo sol, verde muy oscuro y una ventana.
+   La página es un recorrido: se entra por la ventana y se camina el apartamento foto a foto. */
 :root{
-  --bg:#f6f5f1;        /* granito claro */
-  --surface:#ffffff;
-  --ink:#1b211e;
-  --muted:#5f6862;
-  --line:#dfddd4;
-  --action:#17694a;    /* verde parque: solo para acciones */
-  --action-ink:#ffffff;
-  --strip:#c98a3a;     /* franja ocre del piso */
-  --note:#fbf1dc;
-  --photo:#e7e5dc;
-  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --sun:#f2b632; --pine:#0d2219; --pine-2:#16352a;
+  --bg:#f7f4ea; --surface:#ffffff; --ink:#0d2219; --muted:#55625a; --line:#ddd8c6; --note:#fdf0cf;
+  --display:"Familjen Grotesk","Trebuchet MS",system-ui,sans-serif;
   --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    color-scheme:dark;
-    --bg:#121614;--surface:#1a201d;--ink:#ecefea;--muted:#a2aca5;--line:#2c3530;
-    --action:#5cc495;--action-ink:#07140e;--strip:#d9a152;--note:#2f2917;--photo:#232a26;
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme:dark;
-  --bg:#121614;--surface:#1a201d;--ink:#ecefea;--muted:#a2aca5;--line:#2c3530;
-  --action:#5cc495;--action-ink:#07140e;--strip:#d9a152;--note:#2f2917;--photo:#232a26;
+  :root{color-scheme:dark;--bg:#0b1711;--surface:#12251b;--ink:#eef0e6;--muted:#a3b0a7;--line:#254033;--note:#2b2a14}
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;padding-bottom:88px}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
 img{max-width:100%;display:block}
-:focus-visible{outline:3px solid var(--strip);outline-offset:2px}
-.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-h1,h2{font-family:var(--display);text-wrap:balance;line-height:1.1;margin:0}
-h1{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:700;letter-spacing:-.02em}
-h2{font-size:clamp(1.35rem,2.6vw,1.7rem);font-weight:700;letter-spacing:-.01em;margin-bottom:16px;padding-top:18px;border-top:3px solid var(--strip)}
-p{margin:0 0 12px;max-width:65ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);line-height:1.02;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,5vw,3rem);font-weight:700;margin-bottom:22px}
+p{margin:0 0 12px;max-width:62ch}
+.eyebrow{font-weight:700;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;margin:0 0 14px}
+section{padding:72px 0}
 
-header.top{padding:26px 0 18px}
-.place{font-weight:600;font-size:.92rem;color:var(--muted);margin:0 0 8px}
+/* Barra */
+.top{position:sticky;top:0;z-index:20;background:var(--pine);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font-family:var(--display);font-weight:700;font-size:1.15rem;text-decoration:none;letter-spacing:-.01em}
+.brand i{font-style:normal;color:var(--sun)}
+.top .right{display:flex;align-items:center;gap:14px}
+.top .p{font-family:var(--display);font-weight:600;font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:700;text-decoration:none;border:0;cursor:pointer;border-radius:999px;padding:14px 24px;background:var(--pine);color:#fff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.sun{background:var(--sun);color:var(--pine)}
+.btn.sm{padding:9px 16px;font-size:.93rem}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 
-/* Arriba: foto + tarjeta de precio */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px;align-items:stretch}
-.gallery{position:relative;min-width:0}
-.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:16px;background:var(--photo);scrollbar-width:none}
+/* Entrada */
+.hero{background:var(--sun);color:var(--pine);padding:44px 0 56px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(3rem,9.5vw,6rem);font-weight:700;letter-spacing:-.04em;line-height:.92}
+.hero .lead{font-size:clamp(1.1rem,2.4vw,1.35rem);font-weight:500;margin:20px 0 26px;max-width:30ch}
+.hero .go{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.hero .go small{font-weight:600;font-size:.92rem}
+.window{display:block;text-decoration:none;position:relative;justify-self:center;width:min(100%,460px)}
+.window .frame{border:12px solid var(--pine);border-radius:10px;background:var(--pine);overflow:hidden;aspect-ratio:4/3;position:relative}
+.window img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.window:hover img{transform:scale(1.06)}
+.window .sill{height:16px;background:var(--pine);border-radius:3px;margin:0 -10px}
+.window .tag{position:absolute;z-index:2;right:14px;top:-16px;background:var(--pine);color:var(--sun);font-weight:700;font-size:.85rem;padding:7px 13px;border-radius:999px;transform:rotate(4deg)}
+.facts{list-style:none;margin:36px 0 0;padding:20px 0 0;border-top:2px solid var(--pine);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;grid-column:1 / -1}
+.facts b{display:block;font-family:var(--display);font-size:clamp(1.5rem,3.6vw,2.3rem);line-height:1;font-variant-numeric:tabular-nums}
+.facts span{font-size:.9rem;font-weight:600}
+
+/* Recorrido */
+.tour{background:var(--pine);color:#fff;padding:56px 0 64px}
+.tour .head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.tour h2{margin:0}
+.tour .eyebrow{color:var(--sun)}
+.seen{font-weight:600;font-size:.95rem;color:#c9d6cd;font-variant-numeric:tabular-nums}
+.seen b{color:var(--sun)}
+.segs{display:flex;gap:4px;margin-bottom:12px}
+.segs i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.2);transition:background .3s}
+.segs i.v{background:rgba(242,182,50,.55)}
+.segs i.on{background:var(--sun)}
+.stage{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px;background:#07140e;aspect-ratio:16/10;max-height:76vh;width:100%}
 .track::-webkit-scrollbar{display:none}
-.track figure{margin:0;flex:0 0 100%;scroll-snap-align:center;min-width:0;position:relative;aspect-ratio:4/3}
-.track img{width:100%;height:100%;object-fit:contain}
-.track figcaption{position:absolute;left:14px;bottom:14px;background:rgba(12,16,14,.8);color:#fff;font-size:.9rem;font-weight:600;padding:6px 12px;border-radius:999px}
-.nav{position:absolute;top:calc(50% - 22px);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#1b211e;font-size:1.4rem;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.3)}
-.nav.prev{left:12px}.nav.next{right:12px}
-.count{position:absolute;right:14px;bottom:14px;background:rgba(12,16,14,.8);color:#fff;font-size:.85rem;font-weight:600;padding:6px 11px;border-radius:999px;font-variant-numeric:tabular-nums}
+.slide{flex:0 0 100%;min-width:0;height:100%;position:relative;scroll-snap-align:center;margin:0;overflow:hidden}
+.slide .bg{position:absolute;inset:-8%;width:116%;height:116%;max-width:none;object-fit:cover;filter:blur(28px) brightness(.55)}
+.slide .ph{position:relative;width:100%;height:100%;object-fit:contain}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 22px 20px;background:linear-gradient(transparent,rgba(5,14,10,.88));pointer-events:none}
+.slide figcaption b{display:block;font-family:var(--display);font-size:clamp(1.4rem,3.6vw,2.1rem);line-height:1.05;letter-spacing:-.02em}
+.slide figcaption b em{font-style:normal;color:var(--sun);font-variant-numeric:tabular-nums;margin-right:8px}
+.slide figcaption span{display:block;margin-top:6px;max-width:52ch;font-weight:500;color:#e6ece7}
+.slide.end{background:var(--sun);color:var(--pine);display:grid;place-content:center;gap:18px;padding:28px;text-align:center}
+.slide.end h3{font-size:clamp(1.8rem,5.4vw,3.2rem);font-weight:700;max-width:16ch;margin:0 auto}
+.slide.end p{margin:0 auto;font-weight:500;max-width:36ch}
+.slide.end .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.ctrl{display:flex;gap:10px;margin-top:14px}
+.ctrl button{font:inherit;font-weight:700;border:0;cursor:pointer;border-radius:999px;min-height:52px}
+#prev{flex:none;width:52px;background:rgba(255,255,255,.14);color:#fff;font-size:1.3rem}
+#prev:disabled{opacity:.35;cursor:default}
+#next{flex:1;background:var(--sun);color:var(--pine);padding:0 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left}
+#next small{display:block;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
+#next span{font-family:var(--display);font-size:1.15rem;line-height:1.1}
+#next svg{flex:none}
+.chips{display:flex;gap:8px;margin-top:14px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;font:inherit;font-size:.92rem;font-weight:600;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 15px;min-height:40px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:#fff;color:var(--pine);border-color:#fff}
 
-.zones{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.zones button{font:inherit;font-size:.92rem;font-weight:600;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px}
-.zones button span{color:var(--muted);font-weight:500;margin-left:4px;font-variant-numeric:tabular-nums}
-.zones button[aria-pressed="true"]{background:var(--action);border-color:var(--action);color:var(--action-ink)}
-.zones button[aria-pressed="true"] span{color:inherit;opacity:.85}
+/* Razones */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card .n{font-family:var(--display);font-weight:700;font-size:clamp(2.6rem,6vw,3.6rem);line-height:.95;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.card .n small{font-size:.38em;letter-spacing:0;font-weight:600;margin-left:4px}
+.card h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em;line-height:1.2;margin:14px 0 6px}
+.card p{margin:0;color:var(--muted)}
 
-.buy{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;box-shadow:0 8px 28px rgba(27,33,30,.08)}
-.price{font-family:var(--display);font-size:2.25rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
-.price-note{font-size:.9rem;color:var(--muted);margin:8px 0 0}
-.facts{list-style:none;margin:18px 0 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}
-.facts b{display:block;font-family:var(--display);font-size:1.35rem;line-height:1.1;font-variant-numeric:tabular-nums}
-.facts span{font-size:.85rem;color:var(--muted)}
-.btn{display:flex;align-items:center;justify-content:center;background:var(--action);color:var(--action-ink);font-weight:700;text-decoration:none;padding:15px 18px;border-radius:12px;margin-top:16px;text-align:center}
-.btn:hover{filter:brightness(1.08)}
-.phone{margin:12px 0 0;font-size:.92rem;color:var(--muted)}
-.link{color:var(--action);font-weight:700;text-underline-offset:3px}
-.why{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 28px}
-.why dt{font-family:var(--display);font-weight:700;font-size:1.2rem;line-height:1.2}
-.why dd{margin:6px 0 0}
-.loc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:24px 40px;align-items:start}
-.loc img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+/* Ficha */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px}
+ul.list{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+ul.list li{padding-left:26px;position:relative}
+ul.list li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:3px;background:var(--sun)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--muted);width:44%}
+td{font-weight:600;font-variant-numeric:tabular-nums}
+
+/* Ubicación */
+.loc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:24px 44px;align-items:start}
+.loc img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line)}
+.filter{display:flex;gap:8px;margin-bottom:8px}
+.filter button{font:inherit;font-size:.92rem;font-weight:600;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:999px;padding:8px 15px;min-height:40px;cursor:pointer}
+.filter button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .places{list-style:none;margin:0;padding:0}
-.places a{display:flex;align-items:center;gap:12px;padding:10px 0;min-height:46px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.places li[hidden]{display:none}
+.places a{display:flex;align-items:center;gap:12px;padding:11px 0;min-height:48px;border-bottom:1px solid var(--line);text-decoration:none}
 .places a:hover span:nth-child(2){text-decoration:underline}
 .places b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:.85rem;display:grid;place-items:center;font-variant-numeric:tabular-nums}
 .places span:nth-child(2){flex:1;min-width:0}
-.places span:last-child{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.places span:last-child{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
 .small{font-size:.9rem;color:var(--muted)}
-.cta{display:inline-flex;margin-top:22px;padding:15px 28px}
+.link{font-weight:700;text-underline-offset:3px}
 
-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 48px;margin-top:48px}
-main > section{min-width:0}
-.wide{grid-column:1 / -1}
+/* Antes de venir */
+.honest{background:var(--note);border-radius:22px;padding:36px 28px}
+.honest h2{font-size:clamp(1.6rem,4vw,2.3rem)}
+.honest dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 30px}
+.honest dt{font-family:var(--display);font-weight:700;font-size:1.15rem;line-height:1.2}
+.honest dd{margin:6px 0 0}
 
-ul.list{margin:0;padding:0;list-style:none;display:grid;gap:9px}
-ul.list li{padding-left:20px;position:relative}
-ul.list li::before{content:"";position:absolute;left:0;top:.6em;width:9px;height:9px;border-radius:50%;border:2px solid var(--action)}
+/* Visita */
+.visit{background:var(--sun);color:var(--pine)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 56px;align-items:center}
+.visit .price{font-family:var(--display);font-weight:700;font-size:clamp(2.6rem,8vw,4.6rem);line-height:.95;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.visit .sub{font-weight:600;margin:10px 0 24px}
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:16px}
+ol.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;font-weight:500}
+ol.steps li::before{content:counter(s);flex:none;font-family:var(--display);font-weight:700;width:36px;height:36px;border-radius:50%;background:var(--pine);color:var(--sun);display:grid;place-items:center}
 
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:500;color:var(--muted);width:48%}
-td{font-weight:600;font-variant-numeric:tabular-nums}
+footer{padding:26px 0 40px;font-size:.88rem;color:var(--muted)}
 
-
-.honest{background:var(--note);border-radius:16px;padding:6px 24px 22px}
-.honest h2{border-top-color:transparent}
-.honest dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 28px}
-.honest dt{font-weight:700}
-.honest dd{margin:4px 0 0}
-
-ol.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 28px}
-ol.steps li{counter-increment:s}
-ol.steps li::before{content:counter(s);font-family:var(--display);font-weight:700;width:36px;height:36px;border-radius:50%;border:2px solid var(--action);color:var(--action);display:grid;place-items:center;margin-bottom:8px}
-
-footer{margin-top:52px;padding:20px 0 8px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
-
-.bar{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:5}
-.bar b{font-family:var(--display);font-size:1.2rem;font-variant-numeric:tabular-nums}
-.bar small{display:block;font-size:.78rem;color:var(--muted);font-family:var(--body);font-weight:500}
-.bar .btn{margin:0;padding:13px 20px}
-
-@media (max-width:900px){
-  .hero{grid-template-columns:minmax(0,1fr)}
-  main,.loc{grid-template-columns:minmax(0,1fr)}
-  .honest dl,ol.steps,.why{grid-template-columns:minmax(0,1fr)}
+/* Aparición al bajar (solo con JS y sin preferencia de menos movimiento) */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .btn,.window img{transition:none}
 }
-@media (min-width:901px){.bar{display:none}body{padding-bottom:24px}}
+
+@media (max-width:860px){
+  section{padding:52px 0}
+  .hero{padding:30px 0 44px}
+  .hero .wrap,.two,.loc,.visit .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap{gap:30px}
+  .window{width:min(100%,400px)}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;margin-top:8px}
+  .why,.honest dl{grid-template-columns:minmax(0,1fr)}
+  .track{aspect-ratio:4/5;max-height:70vh}
+  .tour{padding:44px 0 52px}
+  .top .p{display:none}
+  .honest{padding:28px 20px}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
+<script>document.documentElement.className='js'</script>
 
-<header class="top">
-  <p class="place">Santa Ana, Barranquilla · Estrato 4 · Último piso (4.º), sin ascensor</p>
-  <h1>121 m² con estudio, junto al Parque Cisneros</h1>
-</header>
-
-<div class="hero">
-  <section class="gallery" aria-label="Fotos del apartamento">
-    <div class="track" id="track" tabindex="0">
-      <figure data-z="cocina"><img src="fotos/04.jpg" alt="Cocina integral vista desde la ventana pasaplatos"><figcaption>Cocina desde el pasaplatos</figcaption></figure>
-      <figure data-z="cocina"><img src="fotos/05.jpg" alt="Cocina integral en U con mesón claro y salpicadero tipo mármol" loading="lazy"><figcaption>Cocina en U</figcaption></figure>
-      <figure data-z="social"><img src="fotos/02.jpg" alt="Zona social vista desde la entrada, con el pasaplatos de la cocina a la izquierda" loading="lazy"><figcaption>Zona social desde la entrada</figcaption></figure>
-      <figure data-z="social"><img src="fotos/01.jpg" alt="Sala amplia con ventanal y piso de granito pulido" loading="lazy"><figcaption>Sala</figcaption></figure>
-      <figure data-z="social"><img src="fotos/03.jpg" alt="Comedor con lámpara colgante, abierto hacia la sala" loading="lazy"><figcaption>Comedor</figcaption></figure>
-      <figure data-z="alcobas"><img src="fotos/06.jpg" alt="Alcoba principal con aire acondicionado y ventilador de techo" loading="lazy"><figcaption>Alcoba principal</figcaption></figure>
-      <figure data-z="alcobas"><img src="fotos/07.jpg" alt="Segunda alcoba con closet blanco, aire acondicionado y ventana" loading="lazy"><figcaption>Segunda alcoba</figcaption></figure>
-      <figure data-z="alcobas"><img src="fotos/08.jpg" alt="Tercera alcoba con closet oscuro y panel de madera en la pared" loading="lazy"><figcaption>Tercera alcoba</figcaption></figure>
-      <figure data-z="alcobas"><img src="fotos/09.jpg" alt="Estudio con ventana hacia el exterior" loading="lazy"><figcaption>Estudio</figcaption></figure>
-      <figure data-z="banos"><img src="fotos/10.jpg" alt="Baño social enchapado en verde con división en vidrio" loading="lazy"><figcaption>Baño social</figcaption></figure>
-      <figure data-z="banos"><img src="fotos/11.jpg" alt="Baño de la alcoba principal con enchape beige y división en vidrio" loading="lazy"><figcaption>Baño de la alcoba principal</figcaption></figure>
-      <figure data-z="servicio"><img src="fotos/12.jpg" alt="Pasillo largo que lleva a las alcobas" loading="lazy"><figcaption>Pasillo de las alcobas</figcaption></figure>
-      <figure data-z="servicio"><img src="fotos/13.jpg" alt="Zona de ropas con lavadero y conexiones para lavadora" loading="lazy"><figcaption>Zona de ropas</figcaption></figure>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Apto Directo, inicio">apto<i>directo</i></a>
+    <div class="right">
+      <span class="p">$349.000.000</span>
+      <a class="btn sun sm" href="https://form.jotform.com/263614064107047" target="_blank" rel="noopener">Pedir visita</a>
     </div>
-    <button class="nav prev" id="prev" type="button" aria-label="Foto anterior">‹</button>
-    <button class="nav next" id="next" type="button" aria-label="Foto siguiente">›</button>
-    <div class="count" id="count" aria-live="polite">1 / 13</div>
-    <div class="zones" id="zones" role="group" aria-label="Ir a una zona del apartamento">
-      <button type="button" data-z="cocina" aria-pressed="true">Cocina<span>2</span></button>
-      <button type="button" data-z="social" aria-pressed="false">Zona social<span>3</span></button>
-      <button type="button" data-z="alcobas" aria-pressed="false">Alcobas y estudio<span>4</span></button>
-      <button type="button" data-z="banos" aria-pressed="false">Baños<span>2</span></button>
-      <button type="button" data-z="servicio" aria-pressed="false">Pasillo y ropas<span>2</span></button>
-    </div>
-  </section>
+  </div>
+</div>
 
-  <aside class="buy" aria-label="Precio y contacto">
-    <div class="price">$349.000.000</div>
-    <p class="price-note">$2,88 millones por m² · Trato directo con la familia propietaria</p>
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Santa Ana, Barranquilla · junto al Parque Cisneros</p>
+      <h1>Entra por esta ventana.</h1>
+      <p class="lead">Detrás hay 121 m², tres alcobas y un estudio. Recórrelo completo antes de venir.</p>
+      <div class="go">
+        <a class="btn" href="#recorrido">Empezar el recorrido
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <small>13 espacios · 1 minuto</small>
+      </div>
+    </div>
+    <a class="window" href="#recorrido" aria-label="Empezar el recorrido por el apartamento">
+      <span class="tag">Toca para entrar</span>
+      <div class="frame"><img src="fotos/04.jpg" alt="Cocina integral vista desde la ventana pasaplatos" width="1600" height="1200"></div>
+      <div class="sill"></div>
+    </a>
     <ul class="facts">
       <li><b>121 m²</b><span>área privada</span></li>
       <li><b>3 + estudio</b><span>alcobas</span></li>
       <li><b>2</b><span>baños</span></li>
       <li><b>1 cubierto</b><span>parqueadero propio</span></li>
     </ul>
-    <a class="btn" href="https://form.jotform.com/263614064107047" target="_blank" rel="noopener">Pedir visita</a>
-    <p class="phone">Formulario de un minuto. Te contactamos para acordar día y hora.</p>
-    <p class="phone"><a class="link" href="#ubicacion">Ver dónde queda</a></p>
-  </aside>
-</div>
+  </div>
+</header>
 
-<main>
-
-  <section class="wide">
-    <h2>Por qué este apartamento</h2>
-    <dl class="why">
-      <div><dt>Tiene 121 m² y un estudio aparte</dt><dd>Sala-comedor amplia, tres alcobas con closet y un estudio con ventana para trabajar en casa. Sale a $2,88 millones por m².</dd></div>
-      <div><dt>Queda al lado del parque y a 2 minutos de la Vía 40</dt><dd>Supermercado a 3 minutos a pie, colegios a 5 y dos universidades a menos de 15. El Gran Malecón está a 7 minutos en carro.</dd></div>
-      <div><dt>Los papeles están limpios</dt><dd>Un solo titular, sin hipoteca ni embargos. En la visita puedes revisar el certificado de tradición.</dd></div>
-    </dl>
-  </section>
-
-  <section>
-    <h2>Cómo es por dentro</h2>
-    <ul class="list">
-      <li>Cocina integral renovada, en U, abierta a la sala por un pasaplatos</li>
-      <li>Sala-comedor amplia con ventanal corrido</li>
-      <li>Tres alcobas con closet; la principal con baño propio</li>
-      <li>Estudio con ventana, aparte de la zona social</li>
-      <li>Dos baños enchapados con división en vidrio</li>
-      <li>Zona de ropas amplia con lavadero</li>
-      <li>Pisos en granito pulido; porcelanato en cocina y baños</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Ficha</h2>
-    <table>
-      <tr><th>Área privada</th><td>121,27 m²</td></tr>
-      <tr><th>Piso</th><td>4.º y último, sin ascensor</td></tr>
-      <tr><th>Parqueadero</th><td>1 propio, cubierto</td></tr>
-      <tr><th>Edificio</th><td>Unas 18 unidades, de 1993, con portería</td></tr>
-      <tr><th>Administración 2026</th><td>$732.000 al mes</td></tr>
-      <tr><th>Se queda</th><td>Aires acondicionados, ventiladores de techo y cerradura digital</td></tr>
-      <tr><th>Papeles</th><td>Un solo titular, sin hipoteca ni embargos</td></tr>
-    </table>
-  </section>
-
-  <section class="wide" id="ubicacion">
-    <h2>Dónde queda y qué tiene cerca</h2>
-    <div class="loc">
+<section class="tour" id="recorrido" aria-label="Recorrido en fotos">
+  <div class="wrap">
+    <div class="head">
       <div>
+        <p class="eyebrow">El recorrido</p>
+        <h2>Camínalo de la puerta al fondo</h2>
+      </div>
+      <p class="seen" id="seen" aria-live="polite">Has visto <b>1</b> de 13 espacios</p>
+    </div>
+    <div class="segs" id="segs" aria-hidden="true"></div>
+    <div class="stage">
+      <div class="track" id="track" tabindex="0" aria-roledescription="carrusel">
+        <figure class="slide" data-n="La entrada"><img class="bg" src="fotos/02.jpg" alt="" aria-hidden="true"><img class="ph" src="fotos/02.jpg" alt="Zona social vista desde la entrada, con el pasaplatos de la cocina a la izquierda"><figcaption><b><em>01</em>La entrada</b><span>Abres la puerta y la sala queda al fondo. A la izquierda, el pasaplatos de la cocina.</span></figcaption></figure>
+        <figure class="slide" data-n="Sala"><img class="bg" src="fotos/01.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/01.jpg" alt="Sala amplia con ventanal y piso de granito pulido" loading="lazy"><figcaption><b><em>02</em>Sala</b><span>Ventanal corrido, piso de granito pulido y ventilador de techo.</span></figcaption></figure>
+        <figure class="slide" data-n="Comedor"><img class="bg" src="fotos/03.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/03.jpg" alt="Comedor con lámpara colgante, abierto hacia la sala" loading="lazy"><figcaption><b><em>03</em>Comedor</b><span>Abierto hacia la sala. Juntos forman una sola zona social.</span></figcaption></figure>
+        <figure class="slide" data-n="Cocina"><img class="bg" src="fotos/04.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/04.jpg" alt="Cocina integral vista desde la ventana pasaplatos" loading="lazy"><figcaption><b><em>04</em>Cocina, desde el pasaplatos</b><span>Renovada. Queda abierta a la sala por esta ventana.</span></figcaption></figure>
+        <figure class="slide" data-n="Cocina en U"><img class="bg" src="fotos/05.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/05.jpg" alt="Cocina integral en U con mesón claro y salpicadero tipo mármol" loading="lazy"><figcaption><b><em>05</em>Cocina en U</b><span>Mesón claro, salpicadero tipo mármol y gabinetes arriba y abajo.</span></figcaption></figure>
+        <figure class="slide" data-n="Pasillo"><img class="bg" src="fotos/12.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/12.jpg" alt="Pasillo largo que lleva a las alcobas" loading="lazy"><figcaption><b><em>06</em>Pasillo</b><span>Separa la zona social de las alcobas.</span></figcaption></figure>
+        <figure class="slide" data-n="Alcoba principal"><img class="bg" src="fotos/06.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/06.jpg" alt="Alcoba principal con aire acondicionado y ventilador de techo" loading="lazy"><figcaption><b><em>07</em>Alcoba principal</b><span>Con baño propio, aire acondicionado y ventilador de techo.</span></figcaption></figure>
+        <figure class="slide" data-n="Baño de la principal"><img class="bg" src="fotos/11.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/11.jpg" alt="Baño de la alcoba principal con enchape beige y división en vidrio" loading="lazy"><figcaption><b><em>08</em>Baño de la principal</b><span>Enchapado, con división en vidrio.</span></figcaption></figure>
+        <figure class="slide" data-n="Segunda alcoba"><img class="bg" src="fotos/07.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/07.jpg" alt="Segunda alcoba con closet blanco, aire acondicionado y ventana" loading="lazy"><figcaption><b><em>09</em>Segunda alcoba</b><span>Closet blanco, aire acondicionado y ventana.</span></figcaption></figure>
+        <figure class="slide" data-n="Tercera alcoba"><img class="bg" src="fotos/08.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/08.jpg" alt="Tercera alcoba con closet oscuro y panel de madera en la pared" loading="lazy"><figcaption><b><em>10</em>Tercera alcoba</b><span>Closet oscuro y panel de madera en la pared.</span></figcaption></figure>
+        <figure class="slide" data-n="Estudio"><img class="bg" src="fotos/09.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/09.jpg" alt="Estudio con ventana hacia el exterior" loading="lazy"><figcaption><b><em>11</em>Estudio</b><span>Con ventana y aparte de la zona social. Sirve de oficina o de cuarto de visitas.</span></figcaption></figure>
+        <figure class="slide" data-n="Baño social"><img class="bg" src="fotos/10.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/10.jpg" alt="Baño social enchapado en verde con división en vidrio" loading="lazy"><figcaption><b><em>12</em>Baño social</b><span>Enchape verde y división en vidrio.</span></figcaption></figure>
+        <figure class="slide" data-n="Zona de ropas"><img class="bg" src="fotos/13.jpg" alt="" aria-hidden="true" loading="lazy"><img class="ph" src="fotos/13.jpg" alt="Zona de ropas con lavadero y conexiones para lavadora" loading="lazy"><figcaption><b><em>13</em>Zona de ropas</b><span>Amplia, con lavadero y conexiones para lavadora.</span></figcaption></figure>
+        <div class="slide end" data-n="Fin del recorrido">
+          <h3>Ya lo viste en fotos. Falta caminarlo.</h3>
+          <p>Las visitas son con cita. Pedirla toma un minuto.</p>
+          <div class="row">
+            <a class="btn" href="https://form.jotform.com/263614064107047" target="_blank" rel="noopener">Pedir visita</a>
+            <a class="btn ghost" href="#ubicacion">Ver dónde queda</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ctrl">
+      <button id="prev" type="button" aria-label="Espacio anterior">←</button>
+      <button id="next" type="button"><div><small id="nextk">Sigue</small><span id="nextn">Sala</span></div>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Ir a una zona del apartamento">
+      <button type="button" data-i="0" aria-pressed="true">Zona social</button>
+      <button type="button" data-i="3" aria-pressed="false">Cocina</button>
+      <button type="button" data-i="5" aria-pressed="false">Alcobas</button>
+      <button type="button" data-i="10" aria-pressed="false">Estudio</button>
+      <button type="button" data-i="11" aria-pressed="false">Baño social y ropas</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow rv">Por qué este apartamento</p>
+    <h2 class="rv">Tres razones para venir a verlo</h2>
+    <div class="why">
+      <div class="card rv"><div class="n">121<small>m²</small></div><h3>Espacio y un estudio aparte</h3><p>Sala-comedor amplia, tres alcobas con closet y un estudio con ventana para trabajar en casa. Sale a $2,88 millones por m².</p></div>
+      <div class="card rv"><div class="n">2<small>min</small></div><h3>Al lado del parque, a 2 minutos de la Vía 40</h3><p>Supermercado a 3 minutos a pie, colegios a 5 y dos universidades a menos de 15. El Gran Malecón, a 7 minutos en carro.</p></div>
+      <div class="card rv"><div class="n">1<small>titular</small></div><h3>Los papeles están limpios</h3><p>Sin hipoteca ni embargos. En la visita puedes revisar el certificado de tradición.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap two">
+    <div class="rv">
+      <h2>Cómo es por dentro</h2>
+      <ul class="list">
+        <li>Cocina integral renovada, en U, abierta a la sala por un pasaplatos</li>
+        <li>Sala-comedor amplia con ventanal corrido</li>
+        <li>Tres alcobas con closet; la principal con baño propio</li>
+        <li>Estudio con ventana, aparte de la zona social</li>
+        <li>Dos baños enchapados con división en vidrio</li>
+        <li>Zona de ropas amplia con lavadero</li>
+        <li>Pisos en granito pulido; porcelanato en cocina y baños</li>
+      </ul>
+    </div>
+    <div class="rv">
+      <h2>Ficha</h2>
+      <table>
+        <tr><th>Precio</th><td>$349.000.000</td></tr>
+        <tr><th>Área privada</th><td>121,27 m²</td></tr>
+        <tr><th>Piso</th><td>4.º y último, sin ascensor</td></tr>
+        <tr><th>Parqueadero</th><td>1 propio, cubierto</td></tr>
+        <tr><th>Edificio</th><td>Unas 18 unidades, de 1993, con portería</td></tr>
+        <tr><th>Estrato</th><td>4</td></tr>
+        <tr><th>Administración 2026</th><td>$732.000 al mes</td></tr>
+        <tr><th>Se queda</th><td>Aires acondicionados, ventiladores de techo y cerradura digital</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow rv">Ubicación</p>
+    <h2 class="rv">Dónde queda y qué tiene cerca</h2>
+    <div class="loc">
+      <div class="rv">
         <img src="mapa.jpg" alt="Mapa de Barranquilla con el Parque Cisneros marcado en verde y diez lugares cercanos numerados, entre la Vía 40, la Calle 72 y el río Magdalena" loading="lazy" width="1350" height="1500">
         <p class="small" style="margin-top:10px">El punto verde es el Parque Cisneros; el edificio queda al lado. La dirección exacta se entrega al confirmar la visita.</p>
         <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Parque+Cisneros%2C+Barranquilla" target="_blank" rel="noopener">Abrir el Parque Cisneros en Google Maps</a></p>
       </div>
-      <div>
-        <ol class="places">
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Ara+Calle+66+Santa+Ana+Barranquilla&amp;travelmode=walking" target="_blank" rel="noopener"><b>1</b><span>Supermercado Ara</span><span>3 min a pie</span></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Ol%C3%ADmpica+Calle+72+Carrera+62+Barranquilla&amp;travelmode=walking" target="_blank" rel="noopener"><b>2</b><span>Olímpica de la Calle 72</span><span>10 min a pie</span></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Universidad+de+la+Costa+CUC+Barranquilla&amp;travelmode=walking" target="_blank" rel="noopener"><b>3</b><span>Universidad de la Costa (CUC)</span><span>12 min a pie</span></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Universidad+Sim%C3%B3n+Bol%C3%ADvar+Sede+1+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>4</b><span>Universidad Simón Bolívar</span><span>3 min en carro</span></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Hotel+El+Prado+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>5</b><span>Hotel El Prado</span><span>4 min en carro</span></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Zool%C3%B3gico+de+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>6</b><span>Zoológico de Barranquilla</span><span>4 min en carro</span></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Centro+Comercial+Portal+del+Prado+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>7</b><span>C.C. Portal del Prado</span><span>5 min en carro</span></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Cl%C3%ADnica+General+del+Norte+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>8</b><span>Clínica General del Norte</span><span>5 min en carro</span></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Gran+Malec%C3%B3n+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>9</b><span>Gran Malecón</span><span>7 min en carro</span></a></li>
-        <li><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Centro+de+Convenciones+Puerta+de+Oro+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>10</b><span>Centro de Convenciones Puerta de Oro</span><span>6 min en carro</span></a></li>
+      <div class="rv">
+        <div class="filter" id="filter" role="group" aria-label="Filtrar lugares">
+          <button type="button" data-m="" aria-pressed="true">Todo</button>
+          <button type="button" data-m="pie" aria-pressed="false">A pie</button>
+          <button type="button" data-m="carro" aria-pressed="false">En carro</button>
+        </div>
+        <ol class="places" id="places">
+        <li data-m="pie"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Ara+Calle+66+Santa+Ana+Barranquilla&amp;travelmode=walking" target="_blank" rel="noopener"><b>1</b><span>Supermercado Ara</span><span>3 min a pie</span></a></li>
+        <li data-m="pie"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Ol%C3%ADmpica+Calle+72+Carrera+62+Barranquilla&amp;travelmode=walking" target="_blank" rel="noopener"><b>2</b><span>Olímpica de la Calle 72</span><span>10 min a pie</span></a></li>
+        <li data-m="pie"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Universidad+de+la+Costa+CUC+Barranquilla&amp;travelmode=walking" target="_blank" rel="noopener"><b>3</b><span>Universidad de la Costa (CUC)</span><span>12 min a pie</span></a></li>
+        <li data-m="carro"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Universidad+Sim%C3%B3n+Bol%C3%ADvar+Sede+1+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>4</b><span>Universidad Simón Bolívar</span><span>3 min en carro</span></a></li>
+        <li data-m="carro"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Hotel+El+Prado+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>5</b><span>Hotel El Prado</span><span>4 min en carro</span></a></li>
+        <li data-m="carro"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Zool%C3%B3gico+de+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>6</b><span>Zoológico de Barranquilla</span><span>4 min en carro</span></a></li>
+        <li data-m="carro"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Centro+Comercial+Portal+del+Prado+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>7</b><span>C.C. Portal del Prado</span><span>5 min en carro</span></a></li>
+        <li data-m="carro"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Cl%C3%ADnica+General+del+Norte+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>8</b><span>Clínica General del Norte</span><span>5 min en carro</span></a></li>
+        <li data-m="carro"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Gran+Malec%C3%B3n+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>9</b><span>Gran Malecón</span><span>7 min en carro</span></a></li>
+        <li data-m="carro"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque+Cisneros%2C+Barranquilla&amp;destination=Centro+de+Convenciones+Puerta+de+Oro+Barranquilla&amp;travelmode=driving" target="_blank" rel="noopener"><b>10</b><span>Centro de Convenciones Puerta de Oro</span><span>6 min en carro</span></a></li>
         </ol>
         <p class="small" style="margin-top:12px">Toca un lugar para ver la ruta en Google Maps. También a pie: colegios del sector a 5 minutos y D1 de la Calle 72 a 10. La Vía 40 está a 2 minutos en carro.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="wide honest">
-    <h2>Lo que debes saber antes de venir</h2>
-    <dl>
-      <div><dt>Cuarto piso sin ascensor</dt><dd>A cambio no hay vecinos arriba, entra buena luz y corre la brisa.</dd></div>
-      <div><dt>Edificio de 1993</dt><dd>Los espacios son más amplios que los de un apartamento nuevo de este precio. La cocina ya está renovada.</dd></div>
-      <div><dt>Administración de $732.000 al mes</dt><dd>Es la cuota de 2026, certificada por la administración. El edificio tiene portería de día, de noche y dominicales. La cuota de 2027 aún no está fijada.</dd></div>
-    </dl>
-  </section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="honest rv">
+      <h2>Lo que debes saber antes de venir</h2>
+      <dl>
+        <div><dt>Cuarto piso sin ascensor</dt><dd>A cambio no hay vecinos arriba, entra buena luz y corre la brisa.</dd></div>
+        <div><dt>Edificio de 1993</dt><dd>Los espacios son más amplios que los de un apartamento nuevo de este precio. La cocina ya está renovada.</dd></div>
+        <div><dt>Administración de $732.000 al mes</dt><dd>Es la cuota de 2026, certificada por la administración. El edificio tiene portería de día, de noche y dominicales. La cuota de 2027 aún no está fijada.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
 
-  <section class="wide">
-    <h2>Cómo visitarlo</h2>
-    <ol class="steps">
+<section class="visit" id="visita">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow">Trato directo con la familia propietaria</p>
+      <div class="price">$349.000.000</div>
+      <p class="sub">121 m² · 3 alcobas + estudio · $2,88 millones por m²</p>
+      <a class="btn" href="https://form.jotform.com/263614064107047" target="_blank" rel="noopener">Pedir visita</a>
+    </div>
+    <ol class="steps rv">
       <li>Llena el formulario con tu nombre y cómo comprarías. Toma un minuto.</li>
       <li>Te contactamos y acordamos día y hora. Las visitas son solo con cita.</li>
       <li>En la visita puedes revisar el certificado de tradición del inmueble.</li>
     </ol>
-    <a class="btn cta" href="https://form.jotform.com/263614064107047" target="_blank" rel="noopener">Pedir visita</a>
-  </section>
-
-</main>
+  </div>
+</section>
 
 <footer>
-  <p>El área viene del certificado de tradición. Los tiempos de recorrido son aproximados y sin tráfico. Fotos reales del apartamento. Mapa: © OpenStreetMap.</p>
+  <div class="wrap">
+    <p>El área viene del certificado de tradición. Los tiempos de recorrido son aproximados y sin tráfico. Fotos reales del apartamento. Mapa: © OpenStreetMap.</p>
+  </div>
 </footer>
-</div>
-
-<div class="bar">
-  <b>$349.000.000<small>121 m² · 3 alcobas + estudio</small></b>
-  <a class="btn" href="https://form.jotform.com/263614064107047" target="_blank" rel="noopener">Pedir visita</a>
-</div>
 
 <script>
 (function(){
-  var track=document.getElementById('track'),figs=[].slice.call(track.querySelectorAll('figure')),
-      count=document.getElementById('count'),zones=[].slice.call(document.querySelectorAll('#zones button')),cur=0;
-  var smooth=!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
-  function go(i){cur=Math.max(0,Math.min(figs.length-1,i));track.scrollTo({left:figs[cur].offsetLeft-track.offsetLeft,behavior:smooth?'smooth':'auto'});}
-  function mark(i){cur=i;count.textContent=(i+1)+' / '+figs.length;var z=figs[i].getAttribute('data-z');
-    zones.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-z')===z?'true':'false');});}
-  zones.forEach(function(b){b.addEventListener('click',function(){var z=b.getAttribute('data-z');
-    for(var k=0;k<figs.length;k++){if(figs[k].getAttribute('data-z')===z){go(k);break;}}});});
-  document.getElementById('prev').addEventListener('click',function(){go(cur-1);});
-  document.getElementById('next').addEventListener('click',function(){go(cur+1);});
-  track.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1);}if(e.key==='ArrowRight'){e.preventDefault();go(cur+1);}});
-  var t;track.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){mark(Math.max(0,Math.min(figs.length-1,Math.round(track.scrollLeft/track.clientWidth))));},70);});
+  var track=document.getElementById('track'),slides=[].slice.call(track.children),
+      segs=document.getElementById('segs'),seenEl=document.getElementById('seen'),
+      prev=document.getElementById('prev'),next=document.getElementById('next'),
+      nk=document.getElementById('nextk'),nn=document.getElementById('nextn'),
+      chips=[].slice.call(document.querySelectorAll('#chips button')),
+      last=slides.length-1,fotos=last,cur=0,seen={};
+  var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  slides.forEach(function(){segs.appendChild(document.createElement('i'));});
+  var bars=[].slice.call(segs.children);
+
+  function go(i){i=Math.max(0,Math.min(last,i));track.scrollTo({left:slides[i].offsetLeft-track.offsetLeft,behavior:calm?'auto':'smooth'});}
+  function mark(i){
+    cur=i;if(i<fotos)seen[i]=1;
+    var n=Object.keys(seen).length;
+    bars.forEach(function(b,k){b.className=k===i?'on':((seen[k]||k===last&&i===last)?'v':'');});
+    seenEl.innerHTML=n>=fotos?'Viste los <b>'+fotos+'</b> espacios':'Has visto <b>'+n+'</b> de '+fotos+' espacios';
+    prev.disabled=i===0;
+    if(i===last){nk.textContent='Otra vez';nn.textContent='Volver a la entrada';}
+    else if(i===last-1){nk.textContent='Último paso';nn.textContent='Terminar el recorrido';}
+    else{nk.textContent='Sigue · '+(i+2)+' de '+fotos;nn.textContent=slides[i+1].getAttribute('data-n');}
+    var act=0;chips.forEach(function(c,k){if(+c.getAttribute('data-i')<=i)act=k;});
+    chips.forEach(function(c,k){c.setAttribute('aria-pressed',k===act&&i<last?'true':'false');});
+  }
+  prev.addEventListener('click',function(){go(cur-1);});
+  next.addEventListener('click',function(){go(cur===last?0:cur+1);});
+  chips.forEach(function(c){c.addEventListener('click',function(){go(+c.getAttribute('data-i'));});});
+  track.addEventListener('click',function(e){
+    if(e.target.closest('a,button'))return;
+    var r=track.getBoundingClientRect();go(cur+((e.clientX-r.left)>r.width*.35?1:-1));
+  });
+  track.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1);}
+    if(e.key==='ArrowRight'){e.preventDefault();go(cur+1);}
+  });
+  var t;track.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){
+    mark(Math.max(0,Math.min(last,Math.round(track.scrollLeft/track.clientWidth))));},60);});
   mark(0);
 
+  // Filtro de lugares
+  var fb=[].slice.call(document.querySelectorAll('#filter button')),pl=[].slice.call(document.querySelectorAll('#places li'));
+  fb.forEach(function(b){b.addEventListener('click',function(){
+    var m=b.getAttribute('data-m');
+    fb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    pl.forEach(function(li){li.hidden=!!m&&li.getAttribute('data-m')!==m;});
+  });});
+
+  // Aparición al bajar
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if(!('IntersectionObserver' in window)||calm){rv.forEach(function(el){el.classList.add('in');});}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){io.observe(el);});
+  }
 })();
 </script>
 </body>
