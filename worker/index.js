@@ -20,9 +20,26 @@ async function capi(env, req, n, url){
 const limpia = s => String(s||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,24);
 async function sha(t){ const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''); }
 const json = (o, st=200) => new Response(JSON.stringify(o), {status: st, headers: {'content-type':'application/json', 'cache-control':'no-store'}});
+const APTO_HOSTS = new Set(['aptodirecto.com', 'www.aptodirecto.com']);
+const APTOS = { '/cisneros': '/apartamento' };
+
 export default {
   async fetch(req, env, ctx){
     const url = new URL(req.url);
+
+    // aptodirecto.com: cada apartamento en su ruta; no expone el resto del sitio.
+    if (APTO_HOSTS.has(url.hostname)){
+      if (url.hostname !== 'aptodirecto.com') return Response.redirect('https://aptodirecto.com' + url.pathname, 301);
+      if (url.pathname === '/') return Response.redirect('https://aptodirecto.com/cisneros/', 302);
+      for (const [ruta, carpeta] of Object.entries(APTOS)){
+        if (url.pathname === ruta) return Response.redirect('https://aptodirecto.com' + ruta + '/', 301);
+        if (url.pathname.startsWith(ruta + '/')){
+          const destino = new URL(carpeta + url.pathname.slice(ruta.length), url);
+          return env.ASSETS.fetch(new Request(destino, req));
+        }
+      }
+      return new Response('No encontrado', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
+    }
     // Enlaces cortos para historias y biografías: medejoenvisto.com/r/halloween lleva a la página marcando el origen.
     if (url.pathname.startsWith('/r/')){
       const s = limpia(url.pathname.slice(3));
